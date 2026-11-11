@@ -56,7 +56,7 @@ export default function Projects() {
           <span className="eyebrow">Selected work</span>
           <h2 className="section-title">Featured platforms &amp; projects.</h2>
           <p className="section-lead">
-            Production MERN &amp; Next.js platforms, microservices, AI discovery, and full-stack applications.
+            Full-stack GenAI apps, Elasticsearch vector/KNN discovery, BullMQ worker pipelines, and Cloud Run deployments.
           </p>
         </div>
 

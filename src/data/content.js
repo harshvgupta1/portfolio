@@ -1,51 +1,49 @@
 export const profile = {
   name: 'Harsh Vardhan Gupta',
   shortName: 'Harsh',
-  title: 'Software Engineer',
+  title: 'Full-Stack Software Engineer',
   tagline:
-    'Software Engineer with 3 years of experience shipping production MERN and Next.js platforms: 60+ REST APIs, GCP Cloud Run & CI/CD pipelines, queue-driven microservices, Elasticsearch-backed search, payment integrations, and AI-assisted development.',
+    'Full-stack engineer with 3+ years building an influencer-marketing SaaS used by brands across India — shipping Elasticsearch search over 1M+ creator profiles, Redis/BullMQ worker pipelines, GenAI features on Gemini & Azure OpenAI, payments, and React dashboards.',
   location: 'Noida, India',
   email: 'harsh872000@gmail.com',
   phone: '+91 7905775453',
-  linkedin: 'https://linkedin.com/in/harsh-vardhan-g-684701134',
+  linkedin: 'https://www.linkedin.com/in/harsh-vardhan-g-684701134/',
   github: 'https://github.com/harshvgupta1',
   portfolio: 'https://portfolio-fy9a.onrender.com/',
   resumeUrl: '/resume.pdf',
   about: [
-    'Software Engineer with 3 years of experience shipping production MERN and Next.js platforms: 60+ REST APIs, queue-driven microservices, Elasticsearch-backed search, and payment integrations.',
-    'At Bridgeness Technologies (Reelax), I architect responsive dashboards and backend systems for creator discovery, campaign lifecycles, tier-based pricing, multi-step approval workflows, and automated payouts.',
-    'Integrated payment gateways including Razorpay and Cashfree with JWT authentication, financial and CRM pipelines with Giddh and Zoho, and Instagram Graph API Comment-to-DM automation.',
-    'Champion of modern Cloud & AI-assisted engineering — deploying containerized services to GCP Cloud Run with automated CI/CD pipelines, and integrating Gemini & OpenAI/LLM APIs into production applications.',
+    'Full-stack engineer with 3+ years building an influencer-marketing SaaS used by brands across India. Top code contributor to the company’s core API and brand web app, shipping end to end.',
+    'Built the creator discovery engine on Elasticsearch over 1M+ Instagram profiles (keyword + vector/KNN search), AI chat search powered by Gemini on Vertex AI with context caching, and live AI campaign analytics streamed over Redis pub/sub and SSE.',
+    'Designed scalable BullMQ/Redis worker pipelines with shared Redis Lua rate limiters, global job locks, and fail-fast retries, alongside an AI persona/KPI agent and MCP server for LLM clients.',
+    'Owned billing, Razorpay subscriptions, GST invoicing via Giddh, Zoho CRM sync, TDS handling, and full-stack React/Redux interfaces across creator discovery, analytics, reports, and custom-field CRM.',
   ],
 }
 
 export const experience = [
   {
     role: 'Software Engineer',
-    company: 'Bridgeness Technologies Pvt. Ltd. (Reelax)',
+    company: 'Bridgeness Technologies (Reelax)',
     period: 'Jan 2024 – Present',
     location: 'Noida, India',
-    summary: 'Influencer-marketing platform: discovery, campaigns, contracts and payouts',
+    summary: 'Top code contributor to core API & brand web app — Elasticsearch, Redis/BullMQ, GenAI & React/Redux',
     bullets: [
-      'Spotlyt Campaign Platform: Architected responsive Next.js dashboards and shipped 60+ Node.js/Express REST APIs covering the end-to-end campaign lifecycle, tier-based pricing and AI creator matching.',
-      'Reelax Platform: Build and maintain the React.js/Redux frontend and Node.js/Express backend for creator discovery, campaigns, contracts and payouts, resulting in 25% more engagements.',
-      'Backend & Search: Designed microservices on MongoDB and MySQL for campaign processing and payouts, deployed on GCP and Azure; built BullMQ/Redis background-job pipelines and Elasticsearch-backed creator discovery.',
-      'Payments & Integrations: Integrated Razorpay and Cashfree with JWT-based authentication; built Instagram Graph API Comment-to-DM automation and integrations with Giddh and Zoho.',
-      'Approval Workflow: Built a multi-step submit → review → approve/reject → rework flow with WhatsApp and email notifications.',
-      'AI-Assisted Engineering: Use Cursor and ChatGPT to scaffold APIs, refactor, debug and speed up feature delivery, and integrate OpenAI/LLM APIs into product features.',
-      'Reliability: Debug production issues and tune performance across the frontend, APIs and data layer.',
+      'Built the creator discovery engine on Elasticsearch over 1M+ Instagram profiles, combining keyword and vector (KNN) retrieval with a weighted relevance and quality scoring model and nightly-precomputed tier percentiles.',
+      'Built AI chat search that turns a brand’s plain-English brief into structured search filters using Gemini on Vertex AI, with context caching for the fixed prompt and taxonomy so each turn sends only the new conversation slice.',
+      'Designed BullMQ/Redis worker pipelines for competitor-research and brand-insight reports, with a Redis Lua rate limiter shared across workers, global job locks and exponential backoff; fail-fast retries cut invalid-handle jobs from 2–3 minutes to ~15 seconds.',
+      'Shipped AI campaign analytics: Gemini classifies comment sentiment and toxicity and tags video creatives by hook, setting and audio, with progress streamed live to the dashboard over Redis pub/sub and SSE; reports export as branded PDFs via Puppeteer.',
+      'Built an AI agent that reads a product URL, builds a target-audience persona, and recommends creator tiers and campaign KPIs from benchmark data; built an MCP server that lets LLM clients such as Claude query platform data.',
+      'Owned billing and finance integrations: Razorpay subscriptions and upgrades, GST invoicing via Giddh, Zoho CRM sync, TDS handling, and invoice delivery by email and WhatsApp.',
+      'Built React/Redux screens for creator discovery, creator profiles, campaign analytics, reports and a custom-field creator CRM; top committer on the brand web app.',
     ],
   },
   {
     role: 'Frontend Developer Intern',
-    company: 'Bridgeness Technologies Pvt. Ltd. (Reelax)',
+    company: 'Bridgeness Technologies (Reelax)',
     period: 'Jul 2023 – Dec 2023',
     location: 'Noida, India',
-    summary: 'Modular UI components & brand discovery dashboards',
+    summary: 'Mobile-first React components, Redux & Core Web Vitals optimization',
     bullets: [
-      'Developed modular, responsive UI components with React.js, Redux and CSS3 for brand-discovery and creator dashboards.',
-      'Integrated RESTful APIs with frontend views and managed asynchronous state with Redux Toolkit.',
-      'Collaborated with senior engineers on code reviews, bug fixes and cross-browser performance optimization.',
+      'Built mobile-first React components and brand-discovery dashboards with Redux and REST APIs, and improved Core Web Vitals through rendering fixes found in code reviews.',
     ],
   },
 ]
@@ -55,7 +53,7 @@ export const education = [
     school: 'Lakshmi Narain College of Technology & Science, Bhopal',
     degree: 'B.Tech, Electronics & Communication Engineering',
     period: '2019 – 2023',
-    detail: 'CGPA 8.33 / 10',
+    detail: 'CGPA: 8.33 / 10',
   },
 ]
 
@@ -66,23 +64,50 @@ export const languages = [
 
 export const projects = [
   {
-    title: 'AI Resume Screener & ATS Matcher',
-    role: 'Full Stack · Gemini AI · GCP CI/CD',
+    title: 'AI Resume Screener & Job Tracker',
+    role: 'Full Stack · Next.js · Gemini API · Cloud Run',
     description:
-      'Decoupled full-stack AI platform built with Next.js 16 App Router, Express, and MySQL (GCP Cloud SQL). Evaluates resumes against job descriptions using Google Gemini 1.5 Flash API with automated CI/CD pipeline deploying Docker containers to GCP Cloud Run upon git push.',
-    tech: ['Next.js 16', 'TypeScript', 'Node.js', 'Express', 'MySQL (Cloud SQL)', 'Gemini API', 'Docker', 'GCP Cloud Run', 'CI/CD'],
-    liveUrl: 'https://ai-resume-backend-muwwcmrsma-ue.a.run.app/health',
+      'Parses PDF resumes and scores them against a job description with Gemini, returning an ATS match score, missing keywords and suggested rewrites, plus a Kanban board to track applications. Every push to main builds a Docker image in Cloud Build and deploys to Cloud Run with zero downtime; data sits in Cloud SQL with connection pooling and schema migrations.',
+    tech: ['Next.js', 'TypeScript', 'Node.js', 'MySQL (Cloud SQL)', 'Gemini API', 'Docker', 'Cloud Run'],
+    liveUrl: 'https://github.com/harshvgupta1/ai-resume-backend',
     githubUrl: 'https://github.com/harshvgupta1/ai-resume-backend',
+    image: null,
+  },
+  {
+    title: 'Elasticsearch 1M+ Creator Discovery Engine',
+    role: 'Search · Vector/KNN · Scoring',
+    description:
+      'Built Reelax’s creator discovery engine on Elasticsearch over 1M+ Instagram profiles, combining keyword and vector (KNN) retrieval with a weighted relevance and quality scoring model and nightly-precomputed tier percentiles.',
+    tech: ['Elasticsearch', 'Vector / KNN', 'Node.js', 'Redis', 'Scoring Model'],
+    liveUrl: 'https://brands.getreelax.com',
+    image: '/projects/ai-search.png',
+  },
+  {
+    title: 'GenAI Search, Analytics & MCP Server',
+    role: 'Vertex AI Gemini · SSE · Puppeteer',
+    description:
+      'Built plain-English AI chat search with Gemini context caching, live video/comment campaign analytics streamed via Redis pub/sub & SSE (with Puppeteer PDF exports), a URL-to-persona KPI AI agent, and an MCP server for Claude & LLM clients.',
+    tech: ['Gemini (Vertex AI)', 'Azure OpenAI', 'Context Caching', 'MCP Server', 'SSE', 'Puppeteer'],
+    liveUrl: 'https://brands.getreelax.com',
     image: null,
   },
   {
     title: 'Spotlyt Campaign Platform',
     role: 'Full Stack · Next.js · Node.js',
     description:
-      'Architected responsive Next.js dashboards and shipped 60+ Node.js/Express REST APIs covering the end-to-end campaign lifecycle, tier-based pricing, and AI creator matching.',
-    tech: ['Next.js', 'Node.js', 'Express.js', 'TypeScript', 'REST APIs', 'AI Matching'],
+      'Architected responsive dashboards and REST APIs covering the end-to-end campaign lifecycle, tier-based pricing, and AI creator matching.',
+    tech: ['Next.js', 'Node.js', 'Express', 'TypeScript', 'REST APIs', 'AI Matching'],
     liveUrl: 'https://spotlyt.in/',
     image: '/projects/spotlyt.png',
+  },
+  {
+    title: 'BullMQ/Redis Pipelines & Billing Infrastructure',
+    role: 'Workers · Redis Lua · FinTech',
+    description:
+      'Designed BullMQ/Redis pipelines with shared Redis Lua rate limiters, global locks, and fail-fast retries (cutting invalid-handle jobs from 2–3 mins to ~15s). Owned Razorpay subscriptions, Giddh GST invoicing, Zoho CRM sync, and TDS handling.',
+    tech: ['BullMQ', 'Redis Lua', 'Node.js', 'Razorpay', 'Cashfree', 'Giddh', 'Zoho CRM'],
+    liveUrl: 'https://brands.getreelax.com',
+    image: null,
   },
   {
     title: 'Swiggy Web Clone',
@@ -94,83 +119,36 @@ export const projects = [
     githubUrl: 'https://github.com/harshvgupta1/React',
     image: null,
   },
-  {
-    title: 'Reelax AI Search & Creator Discovery',
-    role: 'AI & Search · Elasticsearch',
-    description:
-      'Conversational AI chat for influencer discovery with Elasticsearch-backed search — natural-language queries update filters, tags, and a live discovery table for Instagram and YouTube creators in real time.',
-    tech: ['Elasticsearch', 'Prompt Engineering', 'OpenAI API', 'React.js', 'Node.js', 'Redis'],
-    liveUrl: 'https://brands.getreelax.com',
-    image: '/projects/ai-search.png',
-  },
-  {
-    title: 'Reelax Core Platform & Payments',
-    role: 'Full Stack & Integrations',
-    description:
-      'React/Redux frontend and Node.js/Express backend for creator discovery, campaigns, contracts, and payouts. Integrated Razorpay & Cashfree with JWT authentication, and Giddh & Zoho financial workflows.',
-    tech: ['React.js', 'Redux', 'Node.js', 'Express', 'Razorpay', 'Cashfree', 'Zoho API'],
-    liveUrl: 'https://brands.getreelax.com',
-    image: null,
-  },
-  {
-    title: 'Queue-Driven Microservices on GCP & Azure',
-    role: 'Backend Microservices & Cloud',
-    description:
-      'Microservices on MongoDB and MySQL deployed on GCP and Azure; built BullMQ/Redis background-job pipelines, Instagram Graph API Comment-to-DM automation, and multi-step approval workflows.',
-    tech: ['Node.js', 'BullMQ', 'Redis', 'MongoDB', 'MySQL', 'GCP', 'Azure'],
-    liveUrl: 'https://getreelax.com',
-    image: null,
-  },
 ]
 
 export const skills = {
-  Frontend: [
-    'React.js',
-    'Next.js',
-    'TypeScript',
-    'JavaScript (ES6+)',
-    'Redux Toolkit',
-    'HTML5',
-    'CSS3',
-  ],
-  'Backend & APIs': [
+  Languages: ['JavaScript (ES6+)', 'SQL', 'TypeScript (personal projects)'],
+  Backend: [
     'Node.js',
-    'Express.js',
-    'REST APIs (60+ shipped)',
-    'Microservices',
-    'JWT Authentication',
+    'Express',
+    'REST APIs',
+    'Server-Sent Events',
     'BullMQ',
+    'Puppeteer',
+    'JWT auth',
   ],
-  'Databases & Search': ['PostgreSQL', 'MongoDB', 'MySQL', 'Redis', 'Elasticsearch'],
-  'Cloud & DevOps': [
-    'GCP (Cloud Run, Cloud SQL, Cloud Build)',
-    'Docker',
-    'CI/CD Pipelines (GitHub Actions & Cloud Build)',
-    'Azure',
-    'Git / GitHub',
+  'Data & Search': [
+    'Elasticsearch (full-text + vector/KNN search)',
+    'MySQL',
+    'MongoDB',
+    'Redis',
   ],
-  'AI & Tools': [
-    'Google Gemini API',
-    'Cursor',
-    'ChatGPT',
-    'OpenAI / LLM APIs',
-    'Prompt Engineering',
-    'Postman',
-    'Figma',
-    'Agile / Scrum',
+  'AI / LLM': [
+    'Gemini on Vertex AI',
+    'Azure OpenAI',
+    'Embeddings',
+    'Structured JSON Output',
+    'Context Caching',
+    'MCP Servers',
   ],
-  Integrations: [
-    'Razorpay',
-    'Cashfree',
-    'Instagram Graph API',
-    'Giddh',
-    'Zoho',
-  ],
-  'Core Fundamentals': [
-    'Data Structures & Algorithms (DSA)',
-    'System Design',
-    'OOP',
-  ],
+  Frontend: ['React', 'Redux', 'HTML/CSS', 'Tailwind CSS', 'Next.js (personal projects)'],
+  'Cloud & DevOps': ['GCP (Cloud Run, Cloud Build, Compute Engine)', 'Docker', 'CI/CD', 'Git'],
+  Integrations: ['Razorpay', 'Cashfree', 'Zoho CRM', 'Giddh', 'Instagram & YouTube APIs'],
 }
 
 export const navLinks = [

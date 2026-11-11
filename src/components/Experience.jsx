@@ -8,7 +8,7 @@ export default function Experience() {
           <span className="eyebrow">Experience</span>
           <h2 className="section-title">Where I’ve been building.</h2>
           <p className="section-lead">
-            Full-stack delivery &amp; Next.js platforms — 60+ REST APIs, microservices, payment gateways, and AI automation.
+            Full-stack delivery — Elasticsearch (1M+ profiles), Redis/BullMQ pipelines, Gemini &amp; Azure OpenAI features, payments, and React dashboards.
           </p>
         </div>
 

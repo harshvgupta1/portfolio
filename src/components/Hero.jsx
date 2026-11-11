@@ -1,6 +1,6 @@
 import { profile } from '../data/content'
 
-const stack = ['React.js', 'Next.js', 'TypeScript', 'Node.js', 'Express', 'MongoDB']
+const stack = ['Node.js', 'React', 'Elasticsearch', 'Redis / BullMQ', 'GenAI', 'GCP']
 
 export default function Hero() {
   return (
@@ -12,7 +12,7 @@ export default function Hero() {
         <span className="hero-badge">Available for opportunities</span>
 
         <h1 className="hero-name">
-          Hi, I’m Harsh — I build <em>production platforms</em> with MERN &amp; Next.js.
+          Hi, I’m Harsh — I build <em>production SaaS platforms</em> with Node.js, React &amp; GenAI.
         </h1>
 
         <p className="hero-tagline">{profile.tagline}</p>
@@ -43,16 +43,16 @@ export default function Hero() {
 
         <div className="hero-stats">
           <div className="hero-stat">
-            <strong>3</strong>
+            <strong>3+</strong>
             <span>Years experience</span>
           </div>
           <div className="hero-stat">
-            <strong>60+</strong>
-            <span>REST APIs shipped</span>
+            <strong>1M+</strong>
+            <span>Profiles indexed (ES)</span>
           </div>
           <div className="hero-stat">
-            <strong>MERN &amp; Next.js</strong>
-            <span>Core platforms</span>
+            <strong>GenAI &amp; Cloud</strong>
+            <span>Vertex AI · BullMQ · GCP</span>
           </div>
         </div>
       </div>
