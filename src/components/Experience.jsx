@@ -8,7 +8,7 @@ export default function Experience() {
           <span className="eyebrow">Experience</span>
           <h2 className="section-title">Where I’ve been building.</h2>
           <p className="section-lead">
-            Full-stack delivery — Elasticsearch (1M+ profiles), Redis/BullMQ pipelines, Gemini &amp; Azure OpenAI features, payments, and React dashboards.
+            Full-stack delivery — Elasticsearch (1.3M+ profiles), Redis/BullMQ pipelines, Gemini &amp; Azure OpenAI features, billing, CRM, and React dashboards.
           </p>
         </div>
 
@@ -25,9 +25,24 @@ export default function Experience() {
               </p>
               {job.summary && <p className="xp-summary">{job.summary}</p>}
               <ul className="xp-bullets">
-                {job.bullets.map((bullet) => (
-                  <li key={bullet}>{bullet}</li>
-                ))}
+                {job.bullets.map((bullet) => {
+                  const key = typeof bullet === 'string' ? bullet : bullet.title
+                  return (
+                    <li key={key}>
+                      {typeof bullet === 'string' ? (
+                        bullet
+                      ) : (
+                        <>
+                          <strong className="xp-bullet-title">{bullet.title}:</strong>{' '}
+                          {bullet.text}
+                          {bullet.tech && (
+                            <span className="xp-bullet-tech"> Tech: {bullet.tech}.</span>
+                          )}
+                        </>
+                      )}
+                    </li>
+                  )
+                })}
               </ul>
             </article>
           ))}

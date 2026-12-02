@@ -598,6 +598,17 @@ button {
   color: var(--ink-soft);
 }
 
+.xp-bullet-title {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.xp-bullet-tech {
+  color: var(--blue);
+  font-size: 0.9em;
+  font-style: italic;
+}
+
 .xp-bullets li::before {
   content: '';
   position: absolute;
@@ -761,6 +772,41 @@ button {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.45rem;
+}
+
+.project-link-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--blue);
+  background: var(--blue-soft);
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid rgba(37, 99, 235, 0.18);
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s var(--ease);
+}
+
+.project-link-pill .project-arrow {
+  color: var(--blue);
+}
+
+.project-link-pill:hover {
+  background: #dbeafe;
+  border-color: var(--blue);
+  transform: translateY(-1px);
+}
+
+.project-link-pill:hover .project-arrow {
+  transform: translate(2px, -2px);
 }
 
 .project-source-badge {

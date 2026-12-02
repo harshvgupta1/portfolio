@@ -43,16 +43,16 @@ export default function Hero() {
 
         <div className="hero-stats">
           <div className="hero-stat">
-            <strong>3+</strong>
+            <strong>3</strong>
             <span>Years experience</span>
           </div>
           <div className="hero-stat">
-            <strong>1M+</strong>
+            <strong>1.3M+</strong>
             <span>Profiles indexed (ES)</span>
           </div>
           <div className="hero-stat">
-            <strong>GenAI &amp; Cloud</strong>
-            <span>Vertex AI · BullMQ · GCP</span>
+            <strong>300+</strong>
+            <span>Production PRs shipped</span>
           </div>
         </div>
       </div>
