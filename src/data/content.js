@@ -183,6 +183,7 @@ export const skills = {
   ],
   'Data & Search': [
     'Elasticsearch (keyword + kNN vector search)',
+    'PostgreSQL',
     'MySQL',
     'MongoDB',
     'Redis',
