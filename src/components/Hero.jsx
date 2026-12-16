@@ -12,7 +12,7 @@ export default function Hero() {
         <span className="hero-badge">Available for opportunities</span>
 
         <h1 className="hero-name">
-          Hi, I’m Harsh — I build <em>production SaaS platforms</em> with Node.js, React &amp; GenAI.
+          Hi, I’m {profile.name} — I build <em>production SaaS platforms</em> with Node.js, React &amp; GenAI.
         </h1>
 
         <p className="hero-tagline">{profile.tagline}</p>

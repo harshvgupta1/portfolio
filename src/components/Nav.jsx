@@ -18,7 +18,7 @@ export default function Nav() {
     <header className={`nav${scrolled || open ? ' is-scrolled' : ''}`}>
       <div className="container nav-inner">
         <a className="nav-brand" href="#top" onClick={close}>
-          {profile.shortName}
+          {profile.name}
         </a>
 
         <button
